@@ -175,9 +175,12 @@ button:hover {
     padding: 22px;
     margin-bottom: 20px;
     min-width: 0;
-    border: 1px solid white;
+    border: 1px solid #2a4262;
     border-radius: 7px;
     background-color: #324a63;
+     background: #14243a;
+    border: 1px solid #2a4262;
+    border-radius: 12px;
 }
 
 .panel-title
