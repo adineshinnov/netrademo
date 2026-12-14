@@ -284,3 +284,23 @@ tbody td:nth-child(3) {
     font-size: 12px;
     margin-top: 12px;
 }
+.pic{
+    background-color: #14243a;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    padding: 20px;
+    border-radius: 10px;
+    border:1px solid #2a4262;
+    justify-content: center;
+}
+.pic div h2{
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+.pic div img{
+    border-radius: 10px;
+    left: 50px;
+}
+.pic div video{
+    border-radius: 10px;
+}
